@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="./profile/banner.png" alt="Shayan, aspiring developer" width="100%" />
+  <img src="banner.png" alt="Shayan, aspiring developer" width="100%" />
 </p>
 
 <h1 align="center">Hey, I'm Shayan 👋</h1>
